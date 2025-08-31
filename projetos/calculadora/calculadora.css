@@ -1,0 +1,62 @@
+/*Estilo do card principal*/
+.card {
+    max-width: 600px;
+    margin: 40px auto;
+    background: #fff;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    text-align: center;
+}
+
+/*Estilo do visor da calculadora*/
+input#calc-display {
+    width: 90%;
+    margin-bottom: 20px;
+    padding: 16px;
+    text-align: right;
+    font-size: 2.4rem;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+/*Container dos botões*/
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+/*Estilo dos botões*/
+button {
+    width: 120px;
+    height: 80px;
+    font-size: 2rem;
+    cursor: pointer;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    transition: background 0.2s, color 0.2s;
+}
+
+/*Efeito hover nos botões*/
+button:hover {
+    background-color: #0077cc;
+    color: #fff;
+}
+
+
+/* ========= RODAPÉ ========= */
+footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    background: #222;
+    color: #fff;
+    z-index: 1000;
+}

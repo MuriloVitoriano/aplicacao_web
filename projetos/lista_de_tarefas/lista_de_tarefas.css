@@ -1,0 +1,234 @@
+/* ========= RESET BÁSICO ========= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ========= ESTILO GLOBAL ========= */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f4f9;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    /* Garante que o body ocupe a altura total da tela */
+    margin: 0;
+    padding: 0;
+}
+
+/* ========= MENU DE NAVEGAÇÃO ========= */
+nav {
+    background: #222;
+    padding: 15px 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+nav a {
+    color: #fff;
+    font-weight: 500;
+    font-size: 1.1rem;
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition: background 0.3s;
+    text-decoration: none;
+}
+
+nav a:hover {
+    background: #0077cc;
+}
+
+/* ========= CONTEÚDO PRINCIPAL (CARD) ========= */
+.card {
+    max-width: 1000px;
+    width: 90%;
+    margin: 40px auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* ========= SEÇÃO DE INPUTS ========= */
+.input-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+input,
+select {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+    flex: 1;
+    /* Permite que os inputs se expandam */
+    min-width: 150px;
+    /* Garante que os inputs não fiquem muito pequenos */
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    background-color: #0077cc;
+    color: #fff;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background-color: #005fa3;
+}
+
+/* ========= SEÇÃO DE TABELAS ========= */
+.tables-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    /* Quebra a linha em telas menores */
+    gap: 20px;
+}
+
+.table-wrapper {
+    flex: 1;
+    min-width: 200px;
+    animation: fadeIn 0.5s ease forwards;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 10px;
+    color: #0077cc;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead th {
+    background-color: #f0f4f8;
+    padding: 10px;
+    text-align: left;
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+    color: black;
+}
+
+/* Cor da linha de acordo com o prazo */
+.overdue {
+    background-color: #ff4d4d;
+    color: #fff;
+}
+
+.soon {
+    background-color: #ff9933;
+    color: #fff;
+}
+
+.week {
+    background-color: #ffeb3b;
+}
+
+.future {
+    background-color: #66cc66;
+    color: #fff;
+}
+
+tr:hover {
+    opacity: 0.8;
+    cursor: pointer;
+}
+
+/* Bordas coloridas para prioridade */
+#highPriority {
+    border: 2px solid #ff4d4d;
+}
+
+#mediumPriority {
+    border: 2px solid #ffcc00;
+}
+
+#lowPriority {
+    border: 2px solid #33cc33;
+}
+
+/* ========= ANIMAÇÕES ========= */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeOut {
+    from {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    to {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+}
+
+.fade-in {
+    animation: fadeIn 0.3s ease forwards;
+}
+
+.fade-out {
+    animation: fadeOut 0.3s ease forwards;
+}
+
+
+/* ========= RODAPÉ ========= */
+footer {
+    width: 100%;
+    padding: 15px;
+    background: #222;
+    color: #fff;
+    text-align: center;
+    margin-top: auto;
+    /* Empurra o rodapé para o final da página */
+}
+
+/* ========= RESPONSIVIDADE ========= */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .tables-container {
+        flex-direction: column;
+    }
+}
